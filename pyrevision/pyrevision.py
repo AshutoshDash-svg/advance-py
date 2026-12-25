@@ -90,3 +90,12 @@ print(text5[0::1])   # step 1 = every character -> 'Python'
 # # Reversing a string
 # A step of -1 walks backwards from the end, which reverses the string
 print(text5[::-1]) #[start:end:step]
+
+
+### STRINGS ARE IMMUTABLE
+text = "python"
+print(text[0])   # reading a character is fine -> 'p'
+text = "j" + text[1:]   # build a NEW string: 'j' + 'ython' = 'jython', then point `text` at it
+# text[0] = 'j'          # this would fail: TypeError, strings cannot be modified in place
+print(text[0])
+print(text)
