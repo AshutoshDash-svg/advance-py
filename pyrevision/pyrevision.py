@@ -63,3 +63,30 @@ person={
 }
 print(person)
 print(type(person))
+#string slicing 
+text="ashutosh"
+print(text[0:3])#text[start:end]
+#the starting index is included but the end is not included
+text1 = "Artificial Intelligence"
+print(text1[0:5])   # 'Artif'  -> positions 0 to 4
+print(text1[:5])    # same as above: an empty start means "from the beginning"
+print(text1[3:7])   # 'ific'   -> positions 3 to 6
+print(text1[11:])   # 'Intelligence' -> from position 11 to the end
+print(text1[:])     # the whole string (a common way to make a copy)
+
+# slicing with the step
+#text[start: end: step]
+# step = how many positions to jump each time
+text5 = "Python"
+print(text5[0::2])   # every 2nd character -> 'Pto'
+print(text5[0::1])   # step 1 = every character -> 'Python'
+# Only the LAST expression in a cell is displayed, so Jupyter shows just "Python" below.
+# The other strings are created and immediately thrown away.
+"I love python"
+"I"
+"love"
+"Python"
+# text[0:5]
+# # Reversing a string
+# A step of -1 walks backwards from the end, which reverses the string
+print(text5[::-1]) #[start:end:step]
