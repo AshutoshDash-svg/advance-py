@@ -1,0 +1,4 @@
+SELECT * FROM giet;
+SELECT name FROM giet;
+SELECT name, address FROM giet;
+SELECT roll, salary FROM giet;
