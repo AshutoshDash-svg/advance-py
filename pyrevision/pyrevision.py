@@ -99,3 +99,12 @@ text = "j" + text[1:]   # build a NEW string: 'j' + 'ython' = 'jython', then poi
 # text[0] = 'j'          # this would fail: TypeError, strings cannot be modified in place
 print(text[0])
 print(text)
+
+#string methods
+'''strip()'''
+name=" ashutosh " 
+print(name)#tne name was comes with the space
+print(name.strip())
+print(name.upper()) # converts to upper case
+country = "INDIA"
+print(country.lower()) # converts into lowercase
