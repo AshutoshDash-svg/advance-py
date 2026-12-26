@@ -75,4 +75,109 @@ print(numbers)
 # List - mutable - you can change it
 # tuple - immutable - you can not change it
 
-#
+#DICTIONARY IN PYTHON
+# {}
+# key -> value
+user = {
+    "name": "Priyanshu",    # key "name"       -> value "Priyanshu"
+    "age": 25,              # key "age"        -> value 25
+    "is_student": False     # key "is_student" -> value False
+}
+print(user)
+print(user['name'])   # read a value by its key
+print(user['age'])
+user['mobile'] = 1234567890 # add new data into dictionary - assigning to a key that doesn't exist yet creates it
+print(user)
+print(user['mobile'])
+user['name'] = "Toaster Code" # update existing value in dictionary - assigning to an existing key overwrites it
+print(user)
+print(user.keys())
+print(list(user.keys())) # convert the response into list
+# .values() - return values in the dictionary
+print(list(user.values()))
+# .items()
+# items() gives (key, value) pairs; the for loop unpacks each pair into two variables
+for key, values in user.items():
+    print(key, values)
+
+
+# Nested Dictionary
+employee = {
+    "name": "Daisy",
+    "designation": "Developer",
+    "address":{                # the value of "address" is itself a dictionary
+        "house_no": "E1",
+        "city": "London",
+        "pin": "SA18EP"
+    }
+}
+print(employee)
+print(employee["address"])
+print(employee["address"]["house_no"])
+
+
+# Dictionary inside list
+# Each dictionary is one "row" of data; all rows share the same keys (columns)
+# #A list of dictionaries
+users= [
+    {
+        "name": "John",
+        "age": 40,
+        "active": True
+    },
+    {
+        "name": "Bosco",
+        "age": 20,
+        "active": True
+    },
+    {
+        "name": "Simoe",
+        "age": 30,
+        "active": False
+    }
+]
+print(users)
+print(users[1]['name'])
+
+
+
+
+
+#SETS IN PYTHON
+# collection of unique value
+numbers = {1, 2, 3, 4, 5}  
+ # curly brackets without key: value pairs make a setprint(numbers)
+print(type(numbers))        # <class 'set'>
+# All the repeated values collapse into one copy each
+x_set = {1, 2, 3, 3, 4, 5, 7, 9, 9, 9, 9, 5, 5, 3, 0}
+print(x_set)
+# Duplicate strings are removed too. The printed order can differ from the order written - sets are unordered.
+text = {
+    "python",
+    "ai",
+    "chatgpt",
+    "ls",
+    "chatgpt",
+    "python"
+}
+print(text)
+# A list keeps every item, including duplicates, in order
+test_list = [
+    "java",
+    "ai",
+    "gemini",
+    "ls",
+    "chatgpt",
+    "python",
+    "java",
+    "ls"
+]
+print(test_list)
+vocab = set(test_list)   # set() removes duplicates -> the unique "vocabulary" of the list
+print(vocab)
+# membership check
+allowed_label = {"cat", "dog", "bird"}   # e.g. the classes an image classifier is allowed to output
+print(allowed_label)
+print("cat" in allowed_label) 
+print("dog" in allowed_label) 
+print("ashu"in allowed_label)
