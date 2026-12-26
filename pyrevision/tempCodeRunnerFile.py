@@ -1,5 +1,4 @@
-# replace()
-line = "I like Java"
-print(line)
-line = line.replace("Java", "Python")   # replace(old, new) returns a new string; we store it back in `line`
-print(line)
+x = 10 # assignment
+print(x>5)     # True
+print(x>20)    # False
+print(x == 10) # comparison -> True
