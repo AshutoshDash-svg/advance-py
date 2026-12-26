@@ -61,3 +61,18 @@ matrix = [
 print(matrix[0][0])   # row 0, column 0 -> 1
 print(matrix[2][1])   # row 2, column 1 -> 8
 print(matrix)
+
+#TUPLE IN PYTHON
+# tuple is immutable
+# ()
+numbers = (10, 20, 30, 40, 50)   # round brackets create a tuple
+print(numbers)
+print(type(numbers))             # <class 'tuple'>
+print(numbers[1])     # indexing works just like a list -> 20
+print(numbers[0:3])   # slicing works too, and returns a new tuple -> (10, 20, 30)
+numbers[2] = 300   # not allowed - tuples cannot be changed
+print(numbers)
+# List - mutable - you can change it
+# tuple - immutable - you can not change it
+
+#
