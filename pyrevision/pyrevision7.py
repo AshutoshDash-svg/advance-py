@@ -75,3 +75,10 @@ for i in range(0, 10, 2):
 # a negative step counts down: 10, 9, ..., 1 (0 is excluded because stop is never included)
 for i in range(10, 0, -1):
     print(i)
+    
+    
+# Printing both index and the value
+# Works, but needs both range(len(...)) and names[i] - enumerate() below is the cleaner way
+names = ["Alice", "Bob", "Julie"]
+for i in range(len(names)):
+    print(i, names[i])
