@@ -1,4 +1,5 @@
-x = 10 # assignment
-print(x>5)     # True
-print(x>20)    # False
-print(x == 10) # comparison -> True
+
+age = "twenty five"
+print(type(age))
+age = int(age)     # ValueError: Python cannot turn words into a number
+print(type(age))   # never reached, because the line above failed
