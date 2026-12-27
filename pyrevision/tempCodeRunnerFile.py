@@ -1,6 +1,8 @@
-# CONTINUE
-numbers = [1, 2, 3, 4, 5]
-for n in numbers:
-    if n == 3:
-        continue          # skip the rest of this repetition, so 3 is never printed
-    print(n)      
+numbers_vaues=[10,20,30,40,"hello","ashu",60]
+clean_value=[]
+for i in numbers_vaues:
+    try:
+         clean_value.append(float(i))
+    except:
+        print(f"these are not a valid values: {i}")
+print(clean_value)
