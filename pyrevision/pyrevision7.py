@@ -82,3 +82,34 @@ for i in range(10, 0, -1):
 names = ["Alice", "Bob", "Julie"]
 for i in range(len(names)):
     print(i, names[i]) 
+
+
+
+
+#while loop
+count=0
+while count<5:
+    print(count)
+    count+=1
+
+
+     
+#BREAK
+
+numbers = [10, 20, 30, 40, 50]
+for n in numbers:
+    if n == 30:
+        print("Found 30")
+        break             # exit the loop completely - 40 and 50 are never checked
+    else:
+        print("Couldn't found 30")
+    print(n) 
+
+
+
+# CONTINUE
+numbers = [1, 2, 3, 4, 5]
+for n in numbers:
+    if n == 3:
+        continue          # skip the rest of this repetition, so 3 is never printed
+    print(n)      
