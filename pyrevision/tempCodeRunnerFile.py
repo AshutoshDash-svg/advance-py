@@ -1,7 +1,10 @@
-# 3. another way of shallow copy
-data = [1, 2, 3]
-data_copy = list(data)    # list() builds a new list from the items of the old one
+import copy
+data=[
+    [2,3,4],
+    [6,7,8]
+]
+data_copy=copy.deepcopy(data)
 print(data_copy)
-data_copy.append(4)
+data_copy[0].append(5)
 print(data_copy)
 print(data)

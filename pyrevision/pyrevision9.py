@@ -59,3 +59,29 @@ print(data_copy)
 data_copy.append(4)
 print(data_copy)
 print(data)
+
+#the trap of the shalow copy
+data = [
+    [1, 2],
+    [3, 4]
+]
+
+data_copy = data.copy()     # new OUTER list, but it holds the same two inner lists
+data_copy[0].append(9)      # modifies the inner list [1, 2], which both lists share
+print(data_copy)
+print(data)                 # the original changed too: [[1, 2, 9], [3, 4]]
+
+
+#solution of the trap was - deep copy 
+# A deep copy copies the outer container and everything inside it, recursively. The result shares nothing with the original, so changes never leak between them. Use copy.deepcopy().
+# It is slower and uses more memory than a shallow copy, so use it only when you really need fully independent data — for example, saving a snapshot of the best model's weights during training.
+import copy
+data=[
+    [2,3,4],
+    [6,7,8]
+]
+data_copy=copy.deepcopy(data)
+print(data_copy)
+data_copy[0].append(5)
+print(data_copy)
+print(data)
