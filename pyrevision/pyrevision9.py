@@ -17,3 +17,14 @@ print(id(data_copy))
 # Mutable vs immutable
 # Mutable objects can be changed in place after they are created: list, dict, set (and NumPy arrays and PyTorch tensors).
 # Immutable objects can never be changed: int, float, str, tuple, bool. "Changing" one actually creates a new object and moves the variable name to point at it.
+# Mutability - objects that can be changed after they created are called mutable
+# example -list, dict, set
+numb = [1, 2, 3]
+numb.append(4)     # the SAME list object is modified in place - its id doesn't change
+print(numb)
+
+# immutable - int, float,str, tuple, bool
+x = 10
+print(id(x))   # id of the object 10
+x = 20         # 10 is not modified; x now points to a different object, 20
+print(id(x))   # so the id is different
